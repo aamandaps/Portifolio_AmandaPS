@@ -140,6 +140,7 @@ a:hover {
 }
 
 .conteudo-stacktech-titulo {
+    text-align: center;
     margin-bottom: 48px;
     border-top: 1px solid #e9e5e5;
     padding-top: 48px;
@@ -151,6 +152,7 @@ a:hover {
 }
 
 .conteudo-stacktech-titulo2 {
+    text-align: center;
     margin-bottom: 48px;
     padding-top: 48px;
     font-family: "Righteous", sans-serif;
@@ -160,11 +162,22 @@ a:hover {
     margin-bottom: 16px;
 }
 
+/*Container com grid responsivo*/
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 200px);
+    justify-content: center;
+    gap: 6.25rem;
+    max-width: 800px;
+    margin: 0 auto 2rem;
+    padding: 0.5rem 0 1.5rem;
+    overflow-x: visible;
+}
+
+
  /*Padronização dos cards*/
 .card {
-    flex: 0 0 220px;
-    min-height: 220px;
-    scroll-snap-align: start;
+    width: 280px;
     background-color: #2f2f35;
     border: 1px solid #27272a;
     border-radius: 12px;
@@ -172,6 +185,7 @@ a:hover {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
+    gap: 0.5rem;
     box-shadow: 4px 5px 4px rgba(0, 0, 0, 0.25);
 
     /*Texto dos cards*/
@@ -198,31 +212,6 @@ a:hover {
     box-shadow: 0 10px 20px rgba(216, 191, 216, 0.2);
 }
 
-.cards-container {
-    display: flex;
-    gap: 2rem;
-    overflow-x: auto; /*Rolagem horizontal dos cards*/
-    padding: 1rem 0.5rem 1.5rem;
-    scroll-snap-type: x mandatory;
-    padding-bottom: 12px;
-}
-
-/* Barra de rolagem */
-.cards-container::-webkit-scrollbar {
-  height: 5px;
-}
-
-/* Barra de rolagem fundo */
-.cards-container::-webkit-scrollbar-track {
-  background: #18181b;
-  border-radius: 10px;
-}
-
-/* Barra de rolagem cor */
-.cards-container::-webkit-scrollbar-thumb {
-  background: #d8bfd868;
-  border-radius: 10px;
-}
 
 .conteudo-conquistas {
     min-height: 100vh;
