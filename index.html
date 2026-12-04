@@ -14,13 +14,18 @@
 
 </head>
 
-<body>
+<body id="topo">
 
     <header class="cabecalho">
+        
+
         <nav class="menu-header">
+            <a href="#topo" class="logo-topo" aria-label="Voltar ao início">
+                <img src="img/home.png" alt="ícone p/ voltar">
+            </a>
             <a href="#sobremim">Sobre Mim</a>
             <a href="#stacktech">Tecnologias e Interesses</a>
-            <a href="#conquistas">Conquistas</a>
+            
         </nav>
     </header>
 
@@ -30,7 +35,9 @@
             <div class="conteudo-principal-texto">
                 <h1 class="conteudo-principal-texto-titulo">Amanda Sousa</h1>
                 <h2 class="conteudo-principal-texto-subtitulo">
-                    Estudante de Análise e Desenvolvimento de Sistemas
+                    Estudante de Análise e Desenvolvimento de Sistemas.
+                    <br>
+                    Focada em Engenharia de Software, Java, Python e modelagem de sistemas.
                 </h2>
             </div>
             <img class="conteudo-principal-img" src="img/coffeecat.jpeg" alt="gatinho cansado com café" width="400">
@@ -40,13 +47,13 @@
         <section id="sobremim" class="conteudo-sobremim">
             <h3 class="conteudo-sobremim-titulo">Sobre mim</h3>
             <p class="conteudo-sobremim-texto">
-                Olá! Sou a Amanda Sousa, desenvolvedora em formação técnica e acadêmica na área de Análise e
-                Desenvolvimento de Sistemas.
-                Minha trajetória é impulsionada pelo interesse em lógica de programação, arquitetura de sistemas e
-                infraestrutura. Atualmente, aprofundo meus conhecimentos em Java, Python, containerização com Docker,
-                ambiente Linux e fundamentos de Cloud Computing.
-                Objetivo Profissional: Atuar no desenvolvimento de software focado em Backend e engenharia de sistemas,
-                colaborando em projetos reais e evoluindo na criação de arquiteturas de software modernas e escaláveis.
+                Atualmente sou estudante do curso de Análise e Desenvolvimento de Sistemas pela Fatec Zona Leste; além disso, sou formada em Técnico de Desenvolvimento de Sistema pela ETEC Itaquera II.
+                <br>
+                Durante a formação técnica obtive meu primeiro contato com diversas tecnologias, também dominei conceitos iniciais sobre engenharia de software, desenvolvimento web, algoritmos e liguagens de programção.
+                <br>
+                No curso de Análise e Desenvolvimento de Sistemas, consegui me aprofundar em lógica e programação orientada a objetos através de linguagens como Python e Java. Também desenvolvi compreensão acerca de Sistemas Operacionais e arquitetura de hardware, gerenciando ambientes Windows e Linux — incluindo a criação e manutenção de máquinas virtuais — além de estudar processos, threads e virtualização.
+                <br>
+                Paralelamente, melhorei meus conhecimentos em modelagem de sistemas e banco de dados (UML e diagramas MER/DER), levantamento de requisitos e fundamentos de Cloud Computing pela AWS. Para me auxiliar, utilizo ferramentas como IntelliJ IDEA, Visual Studio Code, Visual Paradigm, Git e GitHub para estruturar e versionar meus projetos.
             </p>
         </section>
 
@@ -54,7 +61,7 @@
         <section id="stacktech" class="conteudo-stacktech">
             <!--Subseção Conhecimentos-->
             <h3 class="conteudo-stacktech-titulo"> Conhecimentos </h3>
-            <div class="cards-grid">
+            <div class="cards-grid-conhecimentos">
 
                 <article class="card">
 
@@ -130,7 +137,7 @@
 
             <!--Interesses-->
             <h3 class="conteudo-stacktech-titulo2"> Interesses </h3>
-            <div class="cards-grid">
+            <div class="cards-grid-interesses">
 
                 <article class="card">
 
@@ -168,12 +175,7 @@
             </div>
 
         </section>
-
-        <!--Conquistas-->
-        <section id="conquistas" class="conteudo-conquistas">
-            <h3 class="conteudo-conquistas-titulo"> Conquistas </h3>
-
-        </section>
+      
     </main>
 
     <footer class="rodape">
