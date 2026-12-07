@@ -13,6 +13,7 @@
         font-size: 100%;
         background: linear-gradient(to right, #000, #47395c7a);
         color: #ffffff;
+        overflow-x: clip;
     }
 /*.*/
 
@@ -76,6 +77,8 @@
         position: fixed;
         top: 0;
         width: 100%;
+        z-index: 1000;
+        transform: translateZ(0);
 
         /*Alinhamento*/
         display: flex;
@@ -85,7 +88,7 @@
         padding: 1.25rem 2rem;
     
         /*Estilização*/
-        border-bottom: 1px solid rgba(233, 229, 229, 0.35); /*Borda que separa conteúdo*/
+        border-bottom: 1px solid #e9e5e5; /*Borda que separa conteúdo*/
         backdrop-filter: blur(8px); /*Efeito blur durante a navegação */
     }
 /*Fim Header e Navbar*/
@@ -145,7 +148,7 @@
         }
     /*Fim Apresentação*/    
 
-    /*Seção Sobre mim*/
+    /*Seção Sobre mim + borda*/
         .conteudo-sobremim {
             min-height: 100vh;
             padding: 2rem;
@@ -183,9 +186,8 @@
     /*Seção Stack Tech*/
         .conteudo-stacktech {
             min-height: 100vh;
-            padding: 2rem;
-
-            }
+            padding: 3rem;
+        }
 
         /*Título 'Conhecimentos' + borda */
         .conteudo-stacktech-titulo {
@@ -219,10 +221,9 @@
             grid-template-columns: repeat(4, 200px);
             justify-content: center;
             gap: 6.25rem;
-            max-width: 800px;
+            max-width: 1120px;
             margin: 0 auto 2rem;
-            padding: 0.5rem 0 1.5rem;
-            overflow-x: visible;
+            padding: 1.5rem 0;
         }
 
 
@@ -242,8 +243,8 @@
         /*Padronização dos cards*/
         .card {
             width: 280px;
-            background-color: #2f2f35;
-            border: 1px solid #27272a;
+            background-color: #2f2f35a0;
+            border: 1px solid #27272a55;
             border-radius: 12px;
             padding: 1.25rem;
             display: flex;
@@ -345,7 +346,7 @@
             flex-direction: column;
             align-items: flex-end;
             text-align: right;
-            gap: 0.45;
+            gap: 0.45rem;
         }
 
         .rodape-marca {
@@ -364,5 +365,227 @@
             margin: 0;
         }
     /*Fim infos*/
-    
 /*Fim footer*/
+
+/*Scrollbar*/
+
+    /* P/ ter suporte Firefox e outros*/
+    html {
+        scroll-behavior: smooth;
+    }
+    
+    /*Tamanho da barra*/
+    ::-webkit-scrollbar {
+        width: 8px;
+    }
+
+    /*Fundo da barra*/
+    ::-webkit-scrollbar-track {
+        background: #747077ec;
+    }
+
+    /*Barra*/
+    ::-webkit-scrollbar-thumb {
+        background-color: rgba(207, 191, 216, 0.626);
+        border-radius: 999px;
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+        background-color: #cbbfd870;
+    }
+/*Fim Scrollbar*/
+
+    /*Responsividade*/
+    /* Tablet e notebooks menores */
+    @media (max-width: 1024px) {
+        .conteudo-principal {
+            flex-direction: column-reverse;
+            justify-content: center;
+            text-align: center;
+            padding: 6rem 2rem 3rem;
+            gap: 2.5rem;
+        }
+
+        .conteudo-principal-img {
+            width: 300px;
+            height: 300px;
+        }
+
+        .cards-grid-conhecimentos,
+        .cards-grid-interesses {
+            grid-template-columns: repeat(2, minmax(140px, 180px));
+            gap: 7.5rem;
+        }
+    }
+
+    /* Celular */
+    @media (max-width: 650px) {
+        /* Navbar compacta*/
+        .menu-header {
+            justify-content: flex-end;
+            gap: 0.75rem;
+            padding: 0.9rem 1rem 0.9rem 3.8rem;
+            font-size: 14px;
+        }
+
+        .logo-topo {
+            left: 1rem;
+        }
+
+        .logo-topo img {
+            width: 28px;
+            height: 28px;
+        }
+
+        .menu-header a:not(.logo-topo) {
+            padding: 6px 6px;
+            white-space: nowrap;
+        }
+
+        /* Apresentação */
+        .conteudo-principal {
+            min-height: auto;
+            padding: 5.5rem 1.25rem 3rem;
+            gap: 1.75rem;
+        }
+
+        .conteudo-principal-texto {
+            gap: 16px;
+        }
+
+        .conteudo-principal-texto-titulo {
+            font-size: 42px;
+        }
+
+        .conteudo-principal-texto-subtitulo {
+            font-size: 15px;
+            line-height: 1.45;
+        }
+
+        .conteudo-principal-img {
+            width: 220px;
+            height: 220px;
+        }
+
+        /* Sobre Mim */
+        .conteudo-sobremim {
+            min-height: auto;
+            padding: 2rem 1.25rem;
+        }
+
+        .conteudo-sobremim-titulo {
+            font-size: 32px;
+            padding-top: 32px;
+        }
+
+        .conteudo-sobremim-texto {
+            font-size: 14px;
+            padding: 0;
+            text-align: left;
+        }
+
+        /* Stack Tech e Cards em 1 coluna */
+        .conteudo-stacktech {
+            min-height: auto;
+            padding: 2rem 1.25rem;
+            
+        }
+
+        .conteudo-stacktech-titulo,
+        .conteudo-stacktech-titulo2 {
+            font-size: 32px;
+            padding-top: 32px;
+        }
+
+        .cards-grid-conhecimentos,
+        .cards-grid-interesses {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 0.75rem;
+            padding: 1rem 0;
+        }
+
+        .card {
+            width: 100%;    
+            max-width: none;
+            padding: 0.85rem 0.65rem;
+            gap: 0.35rem;
+            font-size: 0.82rem;
+            border-radius: 10px;        
+        }
+
+        .card img {
+            width: 48px;
+            height: 48px;
+            margin-bottom: 0.25rem;
+        }
+
+        .card h3 {
+            font-size: 0.95rem;
+        }
+
+        .card br {
+            display: none;
+        }
+
+        /* Rodapé empilhado */
+        .rodape {
+            padding: 2rem 1.25rem;
+        }
+
+        .rodape-conteudo {
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 1.75rem;
+        }
+
+        .rodape-titulo {
+            font-size: 24px;
+        }
+
+        .rodape-icons {
+            gap: 1.5rem;
+        }
+
+        .rodape-info {
+            align-items: flex-start;
+            text-align: left;
+        }
+
+        .rodape-marca {
+            font-size: 1.5rem;
+        }
+    }
+/*Fim responsividade*/
+
+
+#topo,
+#sobremim,
+#stacktech,
+.conteudo-sobremim-titulo,
+.conteudo-stacktech-titulo,
+.conteudo-stacktech-titulo2 {
+    scroll-margin-top: 90px;
+}
+
+/* Animação com opacity */
+    @keyframes surgirSecao {
+        0% {
+            opacity: 0.15;
+        }
+        100% {
+            opacity: 1;
+        }
+    }
+
+    /* Ativa home (#topo) */
+    #topo:target .conteudo-principal-texto, 
+    #topo:target .conteudo-principal-img {
+        animation: surgirSecao 0.85s ease both;
+    }
+
+    /* Ativa Sobre Mim (#sobremim) ou Tecnologias e Interesses (#stacktech) */
+    #sobremim:target,
+    #stacktech:target {
+        animation: surgirSecao 0.65s ease both;
+    }
+/*Fim Animação*/
