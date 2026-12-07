@@ -17,23 +17,8 @@ Este repositório contém o código-fonte da minha *landing page* pessoal e port
 - **Objetivo:** Minhas metas de carreira e áreas de interesse em tecnologia.
 - **Minhas Redes:** Links diretos de contato e redes profissionais (LinkedIn, GitHub, E-mail).
 - **Tecnologias e Interesses:** Linguagens e ferramentas que estudo e utilizo (como Java, Python, Linux, Docker e AWS).
-- **Conquistas:** Certificações, badges e marcos acadêmicos.
 
 <br>
 
-##  To-Do List
 
-- [x] Estruturação do layout principal em HTML/CSS
-- [x] Configuração e publicação no GitHub Pages
-- [x] Preencher informações restantes (*Sobre Mim* e *Apresentação*)
-- [x] Adicionar os links reais das redes sociais e e-mail de contato
-- [x] Preencher as seções de **Tecnologias e Interesses**
-- [x] Responsividade para telas mobiles
 
-<br>
-
-## Para Executar o Projeto Localmente
-
-> Clone este repositório:
-   ```bash
-   git clone [https://github.com/aamandaps/Portifolio_AmandaPS.git](https://github.com/aamandaps/Portifolio_AmandaPS.git)
