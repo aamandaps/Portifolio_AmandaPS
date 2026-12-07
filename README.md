@@ -12,7 +12,7 @@ Este repositório contém o código-fonte da minha *landing page* pessoal e port
 
 <img height="380" src="portifolio.png" alt="print da landing page">
 
-## Estrutura da Landing Page
+## ╰┈➤ Estrutura da Página
 
 - **Apresentação:** Perfil inicial com foto/avatar e resumo profissional.
 - **Objetivo:** Minhas metas de carreira e áreas de interesse em tecnologia.
