@@ -28,6 +28,7 @@
     }
 
     .logo-topo img {
+        isolation: isolate; /*Evita que navegadores forcem o tema escuro nesses ícones*/
         width: 36px;
         height: 36px;
         object-fit: contain;
@@ -330,6 +331,7 @@
         }
 
         .rodape-icons img {
+            isolation: isolate; /*Evita que navegadores forcem o tema escuro nesses ícones*/
             width: 28px;
             height: 28px;
             display: block;
@@ -395,8 +397,8 @@
     }
 /*Fim Scrollbar*/
 
-    /*Responsividade*/
-    /* Tablet e notebooks menores */
+/*Responsividade*/
+    /* Tablet e notebooks com telas menores */
     @media (max-width: 1024px) {
         .conteudo-principal {
             flex-direction: column-reverse;
