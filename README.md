@@ -28,7 +28,7 @@ Este repositório contém o código-fonte da minha *landing page* pessoal e port
 - [x] Preencher informações restantes (*Sobre Mim* e *Apresentação*)
 - [x] Adicionar os links reais das redes sociais e e-mail de contato
 - [x] Preencher as seções de **Tecnologias e Interesses**
-- [ ] Responsividade para telas mobiles
+- [x] Responsividade para telas mobiles
 
 <br>
 
