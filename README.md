@@ -10,6 +10,7 @@ Este repositório contém o código-fonte da minha *landing page* pessoal e port
 
 📍 **Acesse o site publicado:** [https://aamandaps.github.io/Portifolio_AmandaPS/](https://aamandaps.github.io/Portifolio_AmandaPS/)
 
+<img height="380" src="portifolio.png" alt="print da landing page">
 
 ## Estrutura da Landing Page
 
