@@ -25,9 +25,9 @@ Este repositório contém o código-fonte da minha *landing page* pessoal e port
 
 - [x] Estruturação do layout principal em HTML/CSS
 - [x] Configuração e publicação no GitHub Pages
-- [ ] Preencher informações restantes (*Lorem Ipsum* e *Apresentação*)
-- [ ] Adicionar os links reais das redes sociais e e-mail de contato
-- [ ] Preencher as seções de **Tecnologias e Interesses** e **Conquistas**
+- [x] Preencher informações restantes (*Sobre Mim* e *Apresentação*)
+- [x] Adicionar os links reais das redes sociais e e-mail de contato
+- [x] Preencher as seções de **Tecnologias e Interesses**
 - [ ] Responsividade para telas mobiles
 
 <br>
