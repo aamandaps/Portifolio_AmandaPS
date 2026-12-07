@@ -1,4 +1,4 @@
-# 🌐 Portfólio Pessoal (Em andamento) — Amanda Sousa
+# 🌐 Portfólio Pessoal de Apresentação — Amanda Sousa
 
 ![HTML5](https://img.shields.io/badge/HTML5-D8BFD8?style=for-the-badge&logo=html5&logoColor=000000&labelColor=D8BFD8)
 ![CSS3](https://img.shields.io/badge/CSS3-D8BFD8?style=for-the-badge&logo=css3&logoColor=000000&labelColor=D8BFD8)
