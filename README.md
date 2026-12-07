@@ -15,8 +15,8 @@ Este repositório contém o código-fonte da minha *landing page* pessoal e port
 
 - **Apresentação:** Perfil inicial com foto/avatar e resumo profissional.
 - **Objetivo:** Minhas metas de carreira e áreas de interesse em tecnologia.
+- **Tecnologias e Interesses:** Linguagens e ferramentas que estudo e utilizo (como Java, Python e meus interesses).
 - **Minhas Redes:** Links diretos de contato e redes profissionais (LinkedIn, GitHub, E-mail).
-- **Tecnologias e Interesses:** Linguagens e ferramentas que estudo e utilizo (como Java, Python, Linux, Docker e AWS).
 
 <br>
 
