@@ -8,9 +8,9 @@
 
 Este repositório contém o código-fonte da minha *landing page* pessoal e portfólio profissional, desenvolvida para reunir minha trajetória acadêmica, habilidades técnicas, conquistas e formas de contato.
 
-📍 **Acesse o site publicado:** [https://aamandaps.github.io/Portifolio_AmandaPS/](https://aamandaps.github.io/Portifolio_AmandaPS/)
+📍 **Acesse o site publicado:** [https://aamandaps.github.io/portifolio-amandasousa/](https://aamandaps.github.io/portifolio-amandasousa/)
 
-<a href=https://aamandaps.github.io/Portifolio_AmandaPS>
+<a href=https://aamandaps.github.io/portifolio-amandasousa/>
   <img height="380" src="portifolio.png" alt="print da landing page">
 </a>
 
